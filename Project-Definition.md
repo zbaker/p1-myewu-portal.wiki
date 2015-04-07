@@ -10,17 +10,19 @@ Mainly 18 - 28 year old students who are currently enrolled/wishing to enroll in
 ## User Flows
 
 ### Pay Tuition
-1. Click financials
-2. click pay tuition
-3. enter payment info
+1. Click Pay Tuition
+2. Enter Payment Info
+3. offer to save info to make paying next time easier
 
 ### Register for Classes
-1. Click Register for upcoming quarter
-2. Search and add classes you wish to register for
+1. Displays that class registration is open
+2. Click Register for upcoming quarter
+3. Search and add classes you wish to register for
 
 ### Course Work
-1. Click Canvas Link
-2. Click course or view upcoming assignments
+1. Shows current classes on main screen
+2. You can click to filter assignments
+3. Otherwise displays all due assignments underneath
 
 ### How is this user experience improved?
-This will make everything clearer, and give the user less of a run around and be more direct
+This will make everything clearer and prominently displayed on the homepage for the user to look at. 
