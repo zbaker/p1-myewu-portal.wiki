@@ -5,7 +5,8 @@
 
 ## User
 In 50 words describe user base
-Mainly 18 - 28 year old students who are currently enrolled/wishing to enroll in classes at EWU.
+
+Mainly 18 - 28 year old students who are currently enrolled/wishing to enroll in classes at EWU. Then, once the quarter started they want to keep up on classes. Fairly technology savy, wants things to be clear and quick to view. 
 
 ## User Flows
 
